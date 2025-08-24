@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Support - ESP32 Map Controller</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			text-align: center;
+			background: #f5f5f5;
+			margin: 0;
+			padding: 50px;
+		}
+
+		.container {
+			background: #fff;
+			padding: 30px;
+			border-radius: 10px;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+			display: inline-block;
+		}
+
+		h1 {
+			color: #333;
+		}
+
+		a {
+			display: inline-block;
+			margin-top: 15px;
+			font-size: 18px;
+			color: #007BFF;
+			text-decoration: none;
+		}
+
+		a:hover {
+			text-decoration: underline;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="container">
+		<h1>Support - ESP32 Map Controller</h1>
+		<p>Pour toute question ou problème, vous pouvez nous contacter :</p>
+		<a href="mailto:palegonisestelle@gmail.com">palegonisestelle@gmail.com</a>
+	</div>
+</body>
+
+</html>
